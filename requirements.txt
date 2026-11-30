@@ -6,3 +6,4 @@ interact
 Dropdown
 plotly.graphs_objects
 widgets
+Checkbox
