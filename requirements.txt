@@ -1,0 +1,8 @@
+pandas
+nunmpy
+matplotlib.pyplot
+seaborn
+interact
+Dropdown
+plotly.graphs_objects
+widgets
