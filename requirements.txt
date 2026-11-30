@@ -1,9 +1,8 @@
 pandas
-nunmpy
-matplotlib.pyplot
+numpy
+matplotlib
 seaborn
 interact
-Dropdown
-plotly.graphs_objects
-widgets
-Checkbox
+plotly
+ipywidgets
+voila
